@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>廊坊雅琪诺窗帘软装馆 - 专业窗帘软装搭配12年</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+:root{--gold:#b8956a;--gold-light:#d4b896;--gold-dark:#8b6f47;--cream:#faf8f5;--warm-white:#fefcf9;--dark:#2c2c2c;--gray:#6b6b6b;--light-gray:#e8e4df;--bg-section:#f5f0ea;--shadow:rgba(139,111,71,0.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans SC',sans-serif;color:var(--dark);background:var(--cream);line-height:1.8;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Noto Serif SC',serif;font-weight:400}
+a{text-decoration:none;color:inherit}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(250,248,245,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--light-gray)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:'Noto Serif SC',serif;font-size:1.3rem;font-weight:700;color:var(--gold-dark);letter-spacing:2px}
+.logo i{margin-right:8px;color:var(--gold)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:0.9rem;color:var(--gray);transition:color 0.3s;position:relative;letter-spacing:1px}
+.nav-links a:hover{color:var(--gold-dark)}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--gold);transition:width 0.3s}
+.nav-links a:hover::after{width:100%}
+.nav-phone{display:flex;align-items:center;gap:6px;color:var(--gold-dark);font-weight:500;font-size:0.95rem}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{width:24px;height:2px;background:var(--dark);transition:0.3s}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#f5eed6 0%,#faf8f5 40%,#f0e8da 100%)}
+.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b8956a' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero-content{text-align:center;position:relative;z-index:1;padding:120px 24px 80px}
+.hero-badge{display:inline-block;padding:8px 28px;border:1px solid var(--gold);color:var(--gold-dark);font-size:0.85rem;letter-spacing:3px;margin-bottom:32px;border-radius:30px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;color:var(--dark);line-height:1.3;margin-bottom:24px;letter-spacing:4px}
+.hero h1 .accent{color:var(--gold-dark)}
+.hero-subtitle{font-size:clamp(1rem,2vw,1.25rem);color:var(--gray);margin-bottom:16px;letter-spacing:2px}
+.hero-stats{display:flex;justify-content:center;gap:48px;margin:48px 0;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat .num{font-family:'Noto Serif SC',serif;font-size:2.5rem;font-weight:700;color:var(--gold-dark);line-height:1.2}
+.hero-stat .label{font-size:0.85rem;color:var(--gray);letter-spacing:1px;margin-top:4px}
+.hero-cta{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 36px;border-radius:4px;font-size:0.95rem;font-weight:500;transition:all 0.3s;cursor:pointer;letter-spacing:1px}
+.btn-primary{background:var(--gold-dark);color:#fff;border:2px solid var(--gold-dark)}
+.btn-primary:hover{background:var(--gold);border-color:var(--gold)}
+.btn-outline{background:transparent;color:var(--gold-dark);border:2px solid var(--gold-dark)}
+.btn-outline:hover{background:var(--gold-dark);color:#fff}
+section{padding:100px 0}
+.section-header{text-align:center;margin-bottom:64px}
+.section-tag{display:inline-block;font-size:0.8rem;color:var(--gold);letter-spacing:4px;text-transform:uppercase;margin-bottom:16px;position:relative}
+.section-tag::before,.section-tag::after{content:'';position:absolute;top:50%;width:40px;height:1px;background:var(--gold-light)}
+.section-tag::before{right:calc(100% + 16px)}
+.section-tag::after{left:calc(100% + 16px)}
+.section-header h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:600;color:var(--dark);margin-bottom:16px;letter-spacing:2px}
+.section-header p{font-size:1rem;color:var(--gray);max-width:600px;margin:0 auto}
+.services{background:var(--warm-white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.service-card{background:var(--cream);padding:40px 32px;border-radius:8px;text-align:center;transition:all 0.3s;border:1px solid transparent}
+.service-card:hover{transform:translateY(-4px);border-color:var(--gold-light);box-shadow:0 12px 40px var(--shadow)}
+.service-icon{width:72px;height:72px;margin:0 auto 24px;background:linear-gradient(135deg,var(--gold-light),var(--cream));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:var(--gold-dark)}
+.service-card h3{font-size:1.15rem;margin-bottom:12px;color:var(--dark);letter-spacing:1px}
+.service-card p{font-size:0.9rem;color:var(--gray);line-height:1.7}
+.products{background:var(--bg-section)}
+.product-tabs{display:flex;justify-content:center;gap:12px;margin-bottom:48px;flex-wrap:wrap}
+.product-tab{padding:10px 28px;border:1px solid var(--light-gray);border-radius:30px;font-size:0.9rem;cursor:pointer;transition:all 0.3s;background:var(--warm-white);color:var(--gray);letter-spacing:1px}
+.product-tab.active,.product-tab:hover{background:var(--gold-dark);color:#fff;border-color:var(--gold-dark)}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px}
+.product-card{background:var(--warm-white);border-radius:10px;overflow:hidden;transition:all 0.3s;border:1px solid var(--light-gray)}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 16px 48px var(--shadow)}
+.product-img{height:220px;display:flex;align-items:center;justify-content:center;font-size:3rem}
+.product-img.c1{background:linear-gradient(135deg,#e8ddd0,#d4c4b0)}
+.product-img.c2{background:linear-gradient(135deg,#d0d8e8,#b0c4d4)}
+.product-img.c3{background:linear-gradient(135deg,#d8e8d0,#c4d4b0)}
+.product-img.c4{background:linear-gradient(135deg,#e8d0d8,#d4b0c4)}
+.product-img.c5{background:linear-gradient(135deg,#e8e0d0,#d4ccb0)}
+.product-img.c6{background:linear-gradient(135deg,#d0e0e8,#b0ccd4)}
+.product-info{padding:24px}
+.product-info h3{font-size:1.05rem;margin-bottom:8px;letter-spacing:1px}
+.product-info p{font-size:0.85rem;color:var(--gray);margin-bottom:12px;line-height:1.6}
+.product-price{font-family:'Noto Serif SC',serif;font-size:1.2rem;color:var(--gold-dark);font-weight:600}
+.product-price span{font-size:0.8rem;color:var(--gray);font-weight:400}
+.pricing{background:var(--warm-white)}
+.price-table-wrapper{overflow-x:auto}
+.price-table{width:100%;border-collapse:collapse;background:var(--warm-white);border-radius:10px;overflow:hidden;box-shadow:0 4px 24px var(--shadow)}
+.price-table thead{background:var(--gold-dark);color:#fff}
+.price-table th{padding:18px 24px;text-align:left;font-weight:600;font-size:0.95rem;letter-spacing:1px}
+.price-table td{padding:16px 24px;font-size:0.9rem;border-bottom:1px solid var(--light-gray)}
+.price-table tbody tr:hover{background:var(--gold-light)}
+.price-table tbody tr:last-child td{border-bottom:none}
+.price-table .price-cell{font-weight:600;color:var(--gold-dark);font-family:'Noto Serif SC',serif;white-space:nowrap}
+.price-category{grid-column:1/-1;background:var(--gold-light);padding:12px 24px!important;font-weight:600;color:var(--gold-dark);font-size:1rem;letter-spacing:2px}
+.advantages{background:var(--bg-section)}
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;text-align:center}
+.adv-item{padding:20px}
+.adv-num{font-family:'Noto Serif SC',serif;font-size:3rem;font-weight:700;color:var(--gold);opacity:0.4;line-height:1;margin-bottom:12px}
+.adv-item h3{font-size:1.1rem;margin-bottom:8px;letter-spacing:1px}
+.adv-item p{font-size:0.85rem;color:var(--gray);line-height:1.7}
+.about{background:var(--warm-white)}
+.about-content{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-visual{background:linear-gradient(135deg,var(--gold-light),var(--cream));border-radius:12px;padding:48px;text-align:center;min-height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.about-visual .big-icon{font-size:5rem;color:var(--gold-dark);margin-bottom:24px}
+.about-visual h3{font-size:1.5rem;color:var(--gold-dark);margin-bottom:12px;letter-spacing:2px}
+.about-visual p{font-size:0.9rem;color:var(--gray)}
+.about-text h2{font-size:2rem;margin-bottom:24px;letter-spacing:2px}
+.about-text .lead{font-size:1.05rem;color:var(--gold-dark);margin-bottom:20px;font-weight:500;line-height:1.8}
+.about-text p{font-size:0.9rem;color:var(--gray);margin-bottom:16px;line-height:1.8}
+.about-list{list-style:none;margin-top:24px}
+.about-list li{padding:8px 0;font-size:0.9rem;display:flex;align-items:center;gap:12px;color:var(--dark)}
+.about-list li i{color:var(--gold);font-size:0.8rem}
+.contact{background:linear-gradient(135deg,var(--gold-dark),#6b5638);color:#fff}
+.contact .section-tag{color:var(--gold-light)}
+.contact .section-tag::before,.contact .section-tag::after{background:rgba(255,255,255,0.3)}
+.contact .section-header h2{color:#fff}
+.contact .section-header p{color:rgba(255,255,255,0.7)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+.contact-card{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:10px;padding:36px;text-align:center;transition:0.3s}
+.contact-card:hover{background:rgba(255,255,255,0.18)}
+.contact-card i{font-size:2rem;margin-bottom:16px;color:var(--gold-light)}
+.contact-card h3{font-size:1.1rem;margin-bottom:12px;letter-spacing:1px}
+.contact-card p{font-size:0.9rem;color:rgba(255,255,255,0.8);line-height:1.6}
+.contact-card a{color:var(--gold-light);font-weight:600;font-size:1.1rem}
+footer{background:var(--dark);color:rgba(255,255,255,0.5);padding:40px 0;text-align:center;font-size:0.85rem}
+.footer-brand{font-family:'Noto Serif SC',serif;font-size:1.2rem;color:var(--gold-light);margin-bottom:12px;letter-spacing:2px}
+footer p{margin-bottom:8px}
+.fade-up{opacity:0;transform:translateY(30px);transition:opacity 0.6s ease,transform 0.6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+@media(max-width:768px){
+  nav .nav-links{display:none}
+  nav .nav-phone{display:none}
+  .hamburger{display:flex}
+  .hero h1{letter-spacing:2px}
+  .hero-stats{gap:24px}
+  .hero-stat .num{font-size:2rem}
+  .about-content{grid-template-columns:1fr;gap:40px}
+  section{padding:64px 0}
+  .section-header{margin-bottom:40px}
+  .price-table th,.price-table td{padding:12px 16px;font-size:0.8rem}
+}
+@media(min-width:769px){.mobile-menu{display:none!important}}
+.mobile-menu{display:none;position:fixed;top:70px;left:0;right:0;background:var(--cream);padding:24px;border-bottom:1px solid var(--light-gray);z-index:999}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 0;font-size:1rem;color:var(--gray);border-bottom:1px solid var(--light-gray)}
+.mobile-menu a:last-child{border-bottom:none}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="logo"><i class="fas fa-gem"></i>雅琪诺窗帘软装</div>
+    <ul class="nav-links">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#services">服务</a></li>
+      <li><a href="#products">产品</a></li>
+      <li><a href="#pricing">价目表</a></li>
+      <li><a href="#about">关于</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+    <a href="tel:13167522222" class="nav-phone"><i class="fas fa-phone"></i> 131-6752-2222</a>
+    <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="#home" onclick="this.parentElement.classList.remove('open')">首页</a>
+  <a href="#services" onclick="this.parentElement.classList.remove('open')">服务</a>
+  <a href="#products" onclick="this.parentElement.classList.remove('open')">产品</a>
+  <a href="#pricing" onclick="this.parentElement.classList.remove('open')">价目表</a>
+  <a href="#about" onclick="this.parentElement.classList.remove('open')">关于</a>
+  <a href="#contact" onclick="this.parentElement.classList.remove('open')">联系我们</a>
+  <a href="tel:13167522222" style="color:var(--gold-dark);font-weight:600"><i class="fas fa-phone"></i> 131-6752-2222</a>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge fade-up">廊坊源头工厂店 · 无品牌溢价</div>
+    <h1 class="fade-up">让廊坊人民都用上<br><span class="accent">没有品牌溢价</span>的好窗帘</h1>
+    <p class="hero-subtitle fade-up">专业做窗帘软装搭配 · 12年设计经验</p>
+    <div class="hero-stats fade-up">
+      <div class="hero-stat"><div class="num">12+</div><div class="label">年专业经验</div></div>
+      <div class="hero-stat"><div class="num">8万+</div><div class="label">廊坊家庭选择</div></div>
+      <div class="hero-stat"><div class="num">2548</div><div class="label">粉丝信赖</div></div>
+      <div class="hero-stat"><div class="num">100%</div><div class="label">免费上门设计</div></div>
+    </div>
+    <div class="hero-cta fade-up">
+      <a href="tel:13167522222" class="btn btn-primary"><i class="fas fa-phone"></i> 预约免费上门</a>
+      <a href="#products" class="btn btn-outline"><i class="fas fa-eye"></i> 浏览产品</a>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">OUR SERVICES</div>
+      <h2>专业服务流程</h2>
+      <p>全廊坊免费上门设计搭配、测量和安装，一站式软装解决方案</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+        <h3>免费上门设计</h3>
+        <p>专业设计师上门量尺，根据您的户型和装修风格，提供一对一的窗帘软装搭配方案</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon"><i class="fas fa-ruler-combined"></i></div>
+        <h3>精准测量</h3>
+        <p>经验丰富的测量师傅上门服务，确保每一寸面料都精准贴合，杜绝浪费</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon"><i class="fas fa-tools"></i></div>
+        <h3>专业安装</h3>
+        <p>自有安装团队，标准化施工流程，确保安装效果完美呈现</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon"><i class="fas fa-couch"></i></div>
+        <h3>全屋软装搭配</h3>
+        <p>从窗帘到墙布、床品、抱枕，提供全屋软装一体化搭配服务</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">PRODUCTS</div>
+      <h2>产品展示</h2>
+      <p>丰富品类，满足不同风格与预算需求</p>
+    </div>
+    <div class="product-tabs fade-up">
+      <div class="product-tab active" onclick="filterProducts('all',this)">全部产品</div>
+      <div class="product-tab" onclick="filterProducts('curtain',this)">窗帘系列</div>
+      <div class="product-tab" onclick="filterProducts('wallpaper',this)">墙布墙绘</div>
+      <div class="product-tab" onclick="filterProducts('bedding',this)">床品家纺</div>
+      <div class="product-tab" onclick="filterProducts('deco',this)">软装配饰</div>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c1">🏠</div>
+        <div class="product-info">
+          <h3>高精密遮光窗帘</h3>
+          <p>高密度织造，遮光率95%以上，适合卧室使用</p>
+          <div class="product-price">¥48 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c2">🌊</div>
+        <div class="product-info">
+          <h3>雪尼尔窗帘</h3>
+          <p>立体纹理，垂感极佳，高档质感</p>
+          <div class="product-price">¥68 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c3">🍃</div>
+        <div class="product-info">
+          <h3>亚麻棉麻窗帘</h3>
+          <p>自然透气，北欧日式风格首选</p>
+          <div class="product-price">¥55 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c4">✨</div>
+        <div class="product-info">
+          <h3>法式刺绣窗帘</h3>
+          <p>精致手工刺绣，奢华典雅</p>
+          <div class="product-price">¥128 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c5">🌸</div>
+        <div class="product-info">
+          <h3>纱帘系列</h3>
+          <p>透光不透人，柔化光线</p>
+          <div class="product-price">¥35 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c6">🪟</div>
+        <div class="product-info">
+          <h3>百叶帘 / 香格里拉帘</h3>
+          <p>现代简约风格，光线自由调节</p>
+          <div class="product-price">¥88 <span>/ 平米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="wallpaper">
+        <div class="product-img c1">🎨</div>
+        <div class="product-info">
+          <h3>无缝墙布</h3>
+          <p>整幅无拼接，环保材质，图案丰富</p>
+          <div class="product-price">¥58 <span>/ 平米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="wallpaper">
+        <div class="product-img c4">🖼️</div>
+        <div class="product-info">
+          <h3>手绘墙布</h3>
+          <p>艺术手绘图案，独一无二</p>
+          <div class="product-price">¥168 <span>/ 平米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="bedding">
+        <div class="product-img c3">🛏️</div>
+        <div class="product-info">
+          <h3>四件套 / 六件套</h3>
+          <p>纯棉、天丝多种材质可选</p>
+          <div class="product-price">¥199 <span>/ 套起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="deco">
+        <div class="product-img c2">🪑</div>
+        <div class="product-info">
+          <h3>装饰抱枕 / 毯子</h3>
+          <p>点睛之笔，为空间增添色彩</p>
+          <div class="product-price">¥39 <span>/ 个起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="deco">
+        <div class="product-img c5">🕯️</div>
+        <div class="product-info">
+          <h3>轨道 / 配件</h3>
+          <p>静音滑轮轨道、罗马杆等全套辅料</p>
+          <div class="product-price">¥25 <span>/ 米起</span></div>
+        </div>
+      </div>
+      <div class="product-card fade-up" data-cat="curtain">
+        <div class="product-img c6">🏡</div>
+        <div class="product-info">
+          <h3>电动智能窗帘</h3>
+          <p>遥控/语音控制，智能家居必备</p>
+          <div class="product-price">¥299 <span>/ 套起</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">PRICE LIST</div>
+      <h2>产品价目表</h2>
+      <p>源头工厂直供，无品牌溢价，品质保证</p>
+    </div>
+    <div class="price-table-wrapper fade-up">
+      <table class="price-table">
+        <thead><tr><th>品类</th><th>产品名称</th><th>规格/说明</th><th>价格</th></tr></thead>
+        <tbody>
+          <tr><td colspan="4" class="price-category">🪟 窗帘系列</td></tr>
+          <tr><td rowspan="6">窗帘</td><td>高精密遮光窗帘</td><td>宽2.8m，遮光率≥95%</td><td class="price-cell">¥48 / 米起</td></tr>
+          <tr><td>雪尼尔窗帘</td><td>宽2.8m，立体纹理</td><td class="price-cell">¥68 / 米起</td></tr>
+          <tr><td>亚麻棉麻窗帘</td><td>宽2.8m，自然透气</td><td class="price-cell">¥55 / 米起</td></tr>
+          <tr><td>法式刺绣窗帘</td><td>宽2.8m，手工刺绣</td><td class="price-cell">¥128 / 米起</td></tr>
+          <tr><td>纱帘系列</td><td>宽2.8m，透光不透人</td><td class="price-cell">¥35 / 米起</td></tr>
+          <tr><td>电动智能窗帘</td><td>含轨道+电机+遥控</td><td class="price-cell">¥299 / 套起</td></tr>
+          <tr><td rowspan="3">窗纱/卷帘</td><td>幻影纱 / 金刚纱</td><td>宽2.8m</td><td class="price-cell">¥35 / 米起</td></tr>
+          <tr><td>百叶帘</td><td>铝制/PVC，定制尺寸</td><td class="price-cell">¥88 / 平米起</td></tr>
+          <tr><td>香格里拉帘</td><td>柔光透景，定制尺寸</td><td class="price-cell">¥128 / 平米起</td></tr>
+          <tr><td colspan="4" class="price-category">🎨 墙布墙绘系列</td></tr>
+          <tr><td rowspan="4">墙布</td><td>无缝墙布（素色）</td><td>宽3m，环保材质</td><td class="price-cell">¥58 / 平米起</td></tr>
+          <tr><td>无缝墙布（提花）</td><td>宽3m，立体提花工艺</td><td class="price-cell">¥98 / 平米起</td></tr>
+          <tr><td>无缝墙布（手绘）</td><td>宽3m，艺术手绘图案</td><td class="price-cell">¥168 / 平米起</td></tr>
+          <tr><td>墙布辅料（基膜/糯米胶）</td><td>环保达标</td><td class="price-cell">¥15 / 平米起</td></tr>
+          <tr><td colspan="4" class="price-category">🛏️ 床品家纺系列</td></tr>
+          <tr><td rowspan="4">床品</td><td>纯棉四件套</td><td>1.5m/1.8m床，60支长绒棉</td><td class="price-cell">¥199 / 套起</td></tr>
+          <tr><td>天丝四件套</td><td>1.5m/1.8m床，冰丝触感</td><td class="price-cell">¥299 / 套起</td></tr>
+          <tr><td>纯棉六件套</td><td>含被套×2+枕套×4</td><td class="price-cell">¥359 / 套起</td></tr>
+          <tr><td>蚕丝被 / 羽绒被</td><td>多规格可选</td><td class="price-cell">¥399 / 条起</td></tr>
+          <tr><td colspan="4" class="price-category">🪑 软装配饰系列</td></tr>
+          <tr><td rowspan="4">配饰</td><td>装饰抱枕</td><td>含芯，多种面料可选</td><td class="price-cell">¥39 / 个起</td></tr>
+          <tr><td>装饰毯 / 盖毯</td><td>针织/羊毛材质</td><td class="price-cell">¥68 / 条起</td></tr>
+          <tr><td>窗帘轨道</td><td>静音滑轮，铝合金</td><td class="price-cell">¥25 / 米起</td></tr>
+          <tr><td>罗马杆</td><td>多种款式，含配件</td><td class="price-cell">¥35 / 米起</td></tr>
+          <tr><td colspan="4" class="price-category">📦 辅料配件系列</td></tr>
+          <tr><td rowspan="3">辅料</td><td>花边 / 绑带</td><td>多种款式可选</td><td class="price-cell">¥12 / 米起</td></tr>
+          <tr><td>铅坠 / 挂球</td><td>配套装饰件</td><td class="price-cell">¥5 / 个起</td></tr>
+          <tr><td>高温定型加工费</td><td>记忆定型，垂感更好</td><td class="price-cell">¥15 / 米</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="text-align:center;margin-top:32px;font-size:0.85rem;color:var(--gray)" class="fade-up">
+      <i class="fas fa-info-circle" style="color:var(--gold)"></i>
+      以上价格为参考价，实际价格根据面料、款式、尺寸而定。欢迎到店或致电咨询，享受工厂直供优惠价！<br>
+      全廊坊 <strong style="color:var(--gold-dark)">免费上门</strong> 设计搭配、测量和安装服务。
+    </p>
+  </div>
+</section>
+
+<section class="advantages">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">WHY CHOOSE US</div>
+      <h2>为什么选择雅琪诺</h2>
+    </div>
+    <div class="adv-grid">
+      <div class="adv-item fade-up"><div class="adv-num">01</div><h3>源头工厂店</h3><p>廊坊同城服务8万+家庭的窗帘源头工厂店，没有中间商赚差价</p></div>
+      <div class="adv-item fade-up"><div class="adv-num">02</div><h3>无品牌溢价</h3><p>愿景是让廊坊人民都用上没有品牌溢价的好窗帘，品质不打折，价格更亲民</p></div>
+      <div class="adv-item fade-up"><div class="adv-num">03</div><h3>12年专业经验</h3><p>深耕窗帘软装搭配行业12年，积累了丰富的设计经验和客户口碑</p></div>
+      <div class="adv-item fade-up"><div class="adv-num">04</div><h3>免费上门服务</h3><p>全廊坊范围内免费上门设计搭配、测量和安装，省心省力</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-visual fade-up">
+        <div class="big-icon"><i class="fas fa-store"></i></div>
+        <h3>廊坊雅琪诺窗帘软装馆</h3>
+        <p>专业窗帘软装搭配 · 12年匠心服务</p>
+        <div style="margin-top:32px;display:flex;gap:24px;flex-wrap:wrap;justify-content:center">
+          <div style="text-align:center"><div style="font-size:2rem;font-weight:700;color:var(--gold-dark);font-family:'Noto Serif SC',serif">8万+</div><div style="font-size:0.8rem;color:var(--gray)">服务家庭</div></div>
+          <div style="text-align:center"><div style="font-size:2rem;font-weight:700;color:var(--gold-dark);font-family:'Noto Serif SC',serif">12年</div><div style="font-size:0.8rem;color:var(--gray)">行业经验</div></div>
+          <div style="text-align:center"><div style="font-size:2rem;font-weight:700;color:var(--gold-dark);font-family:'Noto Serif SC',serif">100%</div><div style="font-size:0.8rem;color:var(--gray)">免费上门</div></div>
+        </div>
+      </div>
+      <div class="about-text fade-up">
+        <div class="section-tag" style="display:inline-block;margin-bottom:16px">ABOUT US</div>
+        <h2>关于雅琪诺</h2>
+        <p class="lead">专业做窗帘软装搭配12年的设计师团队</p>
+        <p>廊坊雅琪诺窗帘软装馆是一家专注于窗帘软装搭配的源头工厂店。我们深耕廊坊本地市场，已为超过8万个家庭提供优质的窗帘软装产品和服务。</p>
+        <p>我们的愿景很简单：<strong>让廊坊人民都用上没有品牌溢价的好窗帘</strong>。通过工厂直供模式，我们省去了中间环节和品牌溢价，将真正的实惠带给每一位客户。</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> 全廊坊免费上门设计搭配</li>
+          <li><i class="fas fa-check-circle"></i> 免费上门测量，精准施工</li>
+          <li><i class="fas fa-check-circle"></i> 专业安装团队，标准化服务</li>
+          <li><i class="fas fa-check-circle"></i> 源头工厂直供，无品牌溢价</li>
+          <li><i class="fas fa-check-circle"></i> 丰富面料库，满足各种风格</li>
+          <li><i class="fas fa-check-circle"></i> 售后保障，无忧服务</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">CONTACT US</div>
+      <h2>联系我们</h2>
+      <p>欢迎预约免费上门设计搭配服务</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card fade-up">
+        <i class="fas fa-phone-alt"></i>
+        <h3>联系电话</h3>
+        <a href="tel:13167522222">131-6752-2222</a>
+        <p style="margin-top:8px;font-size:0.85rem">点击即可拨打电话</p>
+      </div>
+      <div class="contact-card fade-up">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>门店地址</h3>
+        <p style="font-size:1rem;margin-bottom:4px">廊坊市</p>
+        <p style="font-size:0.85rem">欢迎到店参观选购</p>
+      </div>
+      <div class="contact-card fade-up">
+        <i class="fas fa-clock"></i>
+        <h3>营业时间</h3>
+        <p style="font-size:1rem">周一至周日</p>
+        <p style="font-size:0.85rem">08:30 - 18:30</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-brand">雅琪诺窗帘软装馆</div>
+    <p>专业窗帘软装搭配 · 12年匠心服务</p>
+    <p>联系电话：<a href="tel:13167522222" style="color:var(--gold-light)">131-6752-2222</a></p>
+    <p style="margin-top:16px;font-size:0.8rem;opacity:0.6">© 2026 廊坊雅琪诺窗帘软装馆 版权所有</p>
+  </div>
+</footer>
+
+<script>
+const observer=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')})},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+function filterProducts(cat,el){
+  document.querySelectorAll('.product-tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('.product-card').forEach(card=>{card.style.display=(cat==='all'||card.dataset.cat===cat)?'':'none'})
+}
+window.addEventListener('scroll',()=>{const n=document.querySelector('nav');if(window.scrollY>50)n.style.boxShadow='0 2px 20px rgba(0,0,0,0.08)';else n.style.boxShadow='none'})
+</script>
+</body>
+</html>
